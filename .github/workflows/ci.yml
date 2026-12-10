@@ -40,7 +40,7 @@ jobs:
   platform-parse:
     # ITERATION-008 §15: expand matrix to cover ubuntu/windows/macos so any
     # platform-specific JSON parsing or path handling regression is caught.
-    strategy: { fail-fast: false, matrix: { os: [windows-2022, ubuntu-22.04, macos-14] } }
+    strategy: { fail-fast: false, matrix: { os: [windows-2022, ubuntu-22.04, macos-15] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
@@ -55,7 +55,7 @@ jobs:
   # job cannot detect.
   platform-cli:
     if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
-    strategy: { fail-fast: false, matrix: { os: [ubuntu-22.04, macos-14, windows-2022] } }
+    strategy: { fail-fast: false, matrix: { os: [ubuntu-22.04, macos-15, windows-2022] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     env:
