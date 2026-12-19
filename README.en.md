@@ -34,7 +34,7 @@ Plugins never contain native code, scripts, web pages, or WASM. Plugins declare 
 
 | Plugin | Target | Evidence | Writes | Notes |
 |---|---|---|---|---|
-| [`mira.amaster`](plugins/amaster/) | AMaster / Angry Miao compatible devices | hardware-verified | enabled | Protocol A and AM35 paths; mouse lighting and receiver lighting are separate capabilities. |
+| [`mira.amaster`](plugins/amaster/) | AMaster / Angry Miao compatible devices | Protocol A hardware-verified; AM35 fixture-verified (not hardware-verified) | enabled | Protocol A and AM35 paths; AM35 is not yet hardware-verified on an AM Infinity Mouse .97 and Bluetooth remains blocked; mouse lighting and receiver lighting are separate capabilities. |
 | [`mira.logitech-hidpp`](plugins/logitech-hidpp/) | Logitech HID++ 2.0 devices | hardware-verified | enabled | Feature discovery, DPI, report rate, profiles, and lighting capability reads; no fixed model whitelist. |
 | [`mira.example-mock`](plugins/example-mock/) | Runtime sample | fixture-verified | disabled | Test plugin for the host app and runtime. |
 | [`mira.razer-viper`](plugins/razer-viper/) | Verified wired/wireless Razer devices | hardware-verified | disabled | Read-only inventory, DPI, polling rate, battery, charging, firmware, and serial number. |
